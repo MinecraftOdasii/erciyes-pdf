@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Erciyes PDF
+GenericName=PDF Görüntüleyici
+Comment=Dokunmatik akıllı tahtalar için PDF görüntüleyici ve düzenleyici
+Exec=erciyes-pdf %F
+Icon=erciyes-pdf
+Terminal=false
+Categories=Office;Viewer;
+MimeType=application/pdf;
+StartupNotify=true
